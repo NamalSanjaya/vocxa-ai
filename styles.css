@@ -44,3 +44,38 @@ h1,h2,h3,p{margin-top:0}
 @media(max-width:900px){.container{width:min(100% - 48px,740px)}.hero{padding-top:55px}.hero-grid{grid-template-columns:1fr 0.8fr;gap:5px;min-height:450px}.hero h1{font-size:58px;letter-spacing:-3.7px}.hero-art{height:390px}.logo-card{width:260px}.orbit-one{width:370px}.orbit-two{width:390px}.two-col{grid-template-columns:.48fr 1.52fr;gap:30px}.solution-card{grid-column:span 3}.solution-card:nth-child(4){grid-column:span 3}.solution-card:nth-child(5){grid-column:2/span 4}.industries-grid{gap:45px}.section{padding:88px 0}}
 @media(max-width:650px){html{scroll-padding-top:70px}.container{width:calc(100% - 40px)}.site-header{height:70px}nav{gap:14px}nav>a:not(.nav-cta){display:none}.nav-cta{padding:8px 12px}.brand{font-size:17px}.brand img{width:37px;height:37px}.hero{padding-top:58px;min-height:0}.hero-grid{grid-template-columns:1fr;gap:0}.hero-copy{padding-bottom:0}.hero h1{font-size:clamp(48px,13vw,67px);letter-spacing:-3.5px}.hero-intro{font-size:14px}.hero-art{height:310px;margin-top:2px}.logo-card{width:225px}.orbit-one{width:330px;height:150px}.orbit-two{width:330px;height:215px}.signal-a{right:2%;top:35px}.signal-b{left:3%;bottom:40px}.art-caption{bottom:6px;right:0}.hero-bottom{font-size:8px;letter-spacing:.8px;gap:10px}.hero-bottom span:last-child{white-space:nowrap}.section{padding:72px 0}.two-col{grid-template-columns:1fr;gap:27px}.about-content h2,.section-heading h2,.industries-grid h2{font-size:40px;letter-spacing:-2px}.about-content .lead{font-size:16px}.section-heading{display:block;margin-bottom:28px}.section-heading p{margin-top:17px}.solution-grid{grid-template-columns:1fr;gap:11px}.solution-card,.solution-card:nth-child(4),.solution-card:nth-child(5){grid-column:auto;min-height:190px;padding:19px}.card-top{margin-bottom:20px}.industries-section{padding:75px 0}.industries-grid{grid-template-columns:1fr;gap:24px}.industry-list>div{min-height:55px}.contact-section{padding:76px 0 80px}.contact-inner h2{font-size:48px;letter-spacing:-2.5px}.contact-inner>p:not(.eyebrow){max-width:320px}.contact-orb{width:380px}.footer-main{padding:26px 0;min-height:0;display:grid;grid-template-columns:1fr 1fr;gap:18px}.footer-brand{grid-column:1}.footer-main>p{grid-column:2;grid-row:1}.footer-links{grid-column:1/-1;gap:20px}.footer-bottom{height:auto;min-height:58px;gap:15px;font-size:8px}.policy-hero{padding:57px 0 52px}.policy-content{padding-top:40px;padding-bottom:70px}.policy-content h2{font-size:18px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}
+
+/* Dark theme */
+:root{color-scheme:dark;--ink:#edf2ff;--muted:#a4aec3;--paper:#080e1b;--white:#0d1525;--line:#202b40}
+body{background:#080e1b;color:#edf2ff}
+.site-header{background:rgba(8,14,27,.94);border-bottom-color:rgba(180,198,231,.1)}
+nav{color:#aab5ca}
+.nav-cta{border-color:#34415a;color:#edf2ff}
+.about-section,.site-footer{background:#0d1525}
+.section-label{color:#8996ad}
+.label-rule{background:#354158}
+.about-content p{color:#a4aec3}
+.about-content .lead{color:#d3dbee}
+.solutions-section{background:#080e1b}
+.section-heading p{color:#a4aec3}
+.solution-card{background:#101a2c;border-color:#202c43}
+.solution-card:hover{border-color:#7146a0;box-shadow:0 15px 35px rgba(0,0,0,.24)}
+.card-number{color:#8996ad}
+.icon{background:#211a38}
+.icon-chat:after{border-color:#3b2856 transparent transparent transparent}
+.solution-card p,.fine-print{color:#a4aec3}
+.industries-grid h2{color:#edf2ff}
+.contact-section{background:#10192a}
+.contact-inner .eyebrow{color:#aab5ca}
+.contact-inner>p:not(.eyebrow){color:#a4aec3}
+.button-light{background:#172238;color:#edf2ff;border-color:#34415a;box-shadow:0 5px 20px rgba(0,0,0,.14)}
+.footer-main>p{color:#9ba7bd}
+.footer-links{color:#bdc7d9}
+.footer-bottom{color:#8996ad}
+.policy-hero{background:#10192a}
+.policy-hero h1{color:#edf2ff}
+.policy-hero p{color:#a4aec3}
+.policy-content>p:not(.policy-updated){color:#b3bdd0}
+.policy-content h2{color:#edf2ff}
+.policy-content h2+p{color:#a4aec3}
+.policy-updated{color:#8996ad}
